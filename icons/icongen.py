@@ -7,7 +7,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 
-TABLER_VERSION = "3.46.0"
+TABLER_VERSION = "3.55.0"
 TABLER_VARIANT = "outline"
 TABLER_BASE_URL = f"https://cdn.jsdelivr.net/npm/@tabler/icons@{TABLER_VERSION}/icons/{TABLER_VARIANT}"
 

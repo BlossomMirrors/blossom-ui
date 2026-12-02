@@ -1203,6 +1203,13 @@
       ]
     },
     {
+      "name": "heart-handshake-symbolic",
+      "icon": "heart-handshake",
+      "targets": [
+        "emblems/symbolic/heart-handshake-symbolic.svg"
+      ]
+    },
+    {
       "name": "help-about-symbolic",
       "icon": "info-circle",
       "targets": [
@@ -2276,6 +2283,34 @@
       "icon": "device-tablet",
       "targets": [
         "devices/symbolic/tablet-symbolic.svg"
+      ]
+    },
+    {
+      "name": "tag-check-symbolic",
+      "icon": "tag-check",
+      "targets": [
+        "emblems/symbolic/tag-check-symbolic.svg"
+      ]
+    },
+    {
+      "name": "tag-cog-symbolic",
+      "icon": "tag-cog",
+      "targets": [
+        "emblems/symbolic/tag-cog-symbolic.svg"
+      ]
+    },
+    {
+      "name": "tag-exclamation-symbolic",
+      "icon": "tag-exclamation",
+      "targets": [
+        "emblems/symbolic/tag-exclamation-symbolic.svg"
+      ]
+    },
+    {
+      "name": "tag-starred-symbolic",
+      "icon": "tag-starred",
+      "targets": [
+        "emblems/symbolic/tag-starred-symbolic.svg"
       ]
     },
     {
