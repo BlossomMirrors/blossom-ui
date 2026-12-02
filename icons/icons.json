@@ -1203,13 +1203,6 @@
       ]
     },
     {
-      "name": "heart-handshake-symbolic",
-      "icon": "heart-handshake",
-      "targets": [
-        "emblems/symbolic/heart-handshake-symbolic.svg"
-      ]
-    },
-    {
       "name": "help-about-symbolic",
       "icon": "info-circle",
       "targets": [
